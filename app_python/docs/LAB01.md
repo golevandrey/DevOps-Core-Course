@@ -167,4 +167,4 @@ My Kali was partially upgraded: venv could not install pip and curl could not lo
 ## GitHub Community
 golevandrey
 
-TODO
+kakietoslova
